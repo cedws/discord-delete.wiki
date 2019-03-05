@@ -1,0 +1,1 @@
+There's a few pages here that might help you. If you're struggling at all, I don't mind if you raise an issue asking for help.
