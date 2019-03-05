@@ -6,7 +6,7 @@ Here's how to run a full deletion:
 - Navigate to `Privacy & Safety` in your Discord settings
 - Scroll down to `Request all of my Data` and make a request
 
-Wait up to 30 days to be emailed a data archive. If you want to ensure all messages are deleted then you must stop using your account after making this request
+Wait up to 30 days to be emailed a data archive. If you want to ensure all messages are deleted then you must stop using your account after making this request.
 
 - Once you receive an email, download the archive
 - [Find your authentication token](https://github.com/c-edw/discord-delete/wiki/Finding-your-authentication-token)
