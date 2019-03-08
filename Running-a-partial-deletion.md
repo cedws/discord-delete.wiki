@@ -9,4 +9,4 @@ Here's how to run a partial deletion:
 
 If any errors are raised, open an issue. The script is designed to gracefully handle unexpected conditions and shouldn't exit unless something has gone wrong.
 
-Remember, you can pass -v to enable verbose output to get a better idea of what's going on.
+Remember, you can pass `-v` to enable verbose output to get a better idea of what's going on.
