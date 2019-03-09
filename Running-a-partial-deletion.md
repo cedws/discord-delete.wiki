@@ -4,7 +4,12 @@ Here's how to run a partial deletion:
 - Clone this project
 - Install the dependencies with `pip install -r requirements.txt`
 - [Find your authentication token](https://github.com/c-edw/discord-delete/wiki/Finding-your-authentication-token)
-- Run `DISCORD_TOKEN=[YOUR TOKEN] ./discord-delete.py partial`
+- Then,
+    - On Windows (in PowerShell), run:
+        - `$env:DISCORD_TOKEN="[YOUR TOKEN]"`
+        - `python ./discord-delete.py partial`
+    - On Linux, run:
+        - `DISCORD_TOKEN=[YOUR TOKEN] ./discord-delete.py partial`
 - Wait for the deletion to complete
 
 If any errors are raised, open an issue. The script is designed to gracefully handle unexpected conditions and shouldn't exit unless something has gone wrong.
