@@ -10,7 +10,12 @@ Wait up to 30 days to be emailed a data archive. If you want to ensure all messa
 
 - Once you receive an email, download the archive
 - [Find your authentication token](https://github.com/c-edw/discord-delete/wiki/Finding-your-authentication-token)
-- Run `DISCORD_TOKEN=[YOUR TOKEN] ./discord-delete.py full -p [PATH TO ARCHIVE]`
+- Then,
+    - On Windows (in PowerShell), run:
+        - `$env:DISCORD_TOKEN="[YOUR TOKEN]"`
+        - `python ./discord-delete.py full -p [PATH TO ARCHIVE]`
+    - On Linux, run:
+        - `DISCORD_TOKEN=[YOUR TOKEN] ./discord-delete.py full -p [PATH TO ARCHIVE]`
 - Wait for the deletion to complete
 
 If any errors are raised, open an issue. The script is designed to gracefully handle unexpected conditions and shouldn't exit unless something has gone wrong.
