@@ -7,9 +7,9 @@ Here's how to run a partial deletion:
 - Then,
     - On Windows (in PowerShell), run:
         - `$env:DISCORD_TOKEN="[YOUR TOKEN]"`
-        - `python ./discord-delete.py partial`
+        - `python ./discord_delete.py partial`
     - On Linux, run:
-        - `DISCORD_TOKEN=[YOUR TOKEN] ./discord-delete.py partial`
+        - `DISCORD_TOKEN=[YOUR TOKEN] ./discord_delete.py partial`
 - Wait for the deletion to complete
 
 If any errors are raised, open an issue. The script is designed to gracefully handle unexpected conditions and shouldn't exit unless something has gone wrong.
