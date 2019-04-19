@@ -13,9 +13,9 @@ Wait up to 30 days to be emailed a data archive. If you want to ensure all messa
 - Then,
     - On Windows (in PowerShell), run:
         - `$env:DISCORD_TOKEN="[YOUR TOKEN]"`
-        - `python ./discord-delete.py full -p [PATH TO ARCHIVE]`
+        - `python ./discord_delete.py full -p [PATH TO ARCHIVE]`
     - On Linux, run:
-        - `DISCORD_TOKEN=[YOUR TOKEN] ./discord-delete.py full -p [PATH TO ARCHIVE]`
+        - `DISCORD_TOKEN=[YOUR TOKEN] ./discord_delete.py full -p [PATH TO ARCHIVE]`
 - Wait for the deletion to complete
 
 If any errors are raised, open an issue. The script is designed to gracefully handle unexpected conditions and shouldn't exit unless something has gone wrong.
