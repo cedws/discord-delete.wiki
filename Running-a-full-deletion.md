@@ -1,3 +1,5 @@
+**The functionality of full deletion is [currently being investigated](https://github.com/c-edw/discord-delete/issues/11). Don't rely on it for now.**
+
 A full deletion will theoretically delete *all* of your messages as long as you discontinue use of the account after making a data request.
 
 Here's how to run a full deletion:
