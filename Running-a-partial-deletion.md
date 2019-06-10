@@ -1,5 +1,3 @@
-A partial deletion will find and delete as many of your messages as possible. However, messages sent in servers which you're no longer participating in won't be found. If you want these messages to be deleted too, you must run a [full deletion](https://github.com/c-edw/discord-delete/wiki/Running-a-full-deletion).
-
 Here's how to run a partial deletion:
 - Clone this project
 - Install the dependencies with `pip install -r requirements.txt`
