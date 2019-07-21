@@ -1,6 +1,7 @@
 **The functionality of full deletion is [currently being investigated](https://github.com/c-edw/discord-delete/issues/11). Don't rely on it for now.**
 
 Here's how to run a full deletion:
+- Install Python 3
 - Clone this project
 - Install the dependencies with `pip install -r requirements.txt`
 - Navigate to `Privacy & Safety` in your Discord settings
