@@ -1,4 +1,5 @@
 Here's how to run a partial deletion:
+- Install Python 3
 - Clone this project
 - Install the dependencies with `pip install -r requirements.txt`
 - [Find your authentication token](https://github.com/c-edw/discord-delete/wiki/Finding-your-authentication-token)
