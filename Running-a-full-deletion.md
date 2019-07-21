@@ -2,7 +2,7 @@
 
 Here's how to run a full deletion:
 - Install Python 3
-- Clone this project
+- Download the latest [release](https://github.com/c-edw/discord-delete/releases)
 - Install the dependencies with `pip install -r requirements.txt`
 - Navigate to `Privacy & Safety` in your Discord settings
 - Scroll down to `Request all of my Data` and make a request
