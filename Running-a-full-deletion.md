@@ -1,4 +1,4 @@
-**The functionality of full deletion is [currently being investigated](https://github.com/c-edw/discord-delete/issues/11). Don't rely on it for now.**
+**Full deletion is not capable of deleting messages from channels you've already left due to restrictions in the Discord API. This mode will be deprecated soon.**
 
 Here's how to run a full deletion:
 - Install Python 3
