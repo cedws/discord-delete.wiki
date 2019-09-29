@@ -1,6 +1,6 @@
 Here's how to run a partial deletion:
-- Download the latest [release](https://github.com/c-edw/discord-delete/releases)
-- [Find your authentication token](https://github.com/c-edw/discord-delete/wiki/Finding-your-authentication-token)
+- Download the latest [release](https://github.com/adversarialtools/discord-delete/releases)
+- [Find your authentication token](https://github.com/adversarialtools/discord-delete/wiki/Finding-your-authentication-token)
 - Then,
     - On Windows (in PowerShell), run:
         - `$env:DISCORD_TOKEN="[YOUR TOKEN]"`
