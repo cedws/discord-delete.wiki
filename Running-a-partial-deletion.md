@@ -8,7 +8,7 @@ Here's how to run a partial deletion:
 
         As a last resort, you may need to instead [find your authentication token](https://github.com/adversarialtools/discord-delete/wiki/Finding-your-authentication-token) and do the following:
         - `$env:DISCORD_TOKEN="[YOUR TOKEN HERE]"`
-        - `./discord-delete-windows partial`
+        - `./discord-delete-windows.exe partial`
     - On Linux:
         - [Find your authentication token](https://github.com/adversarialtools/discord-delete/wiki/Finding-your-authentication-token)
         - `DISCORD_TOKEN=[YOUR TOKEN HERE] ./discord-delete-linux partial`
