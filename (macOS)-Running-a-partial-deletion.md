@@ -1,6 +1,6 @@
 Here's how to run a partial deletion on macOS:
 
-- [Download the latest release](https://github.com/adversarialtools/discord-delete/releases) for macOS (`darwin`)
+- [Download the latest release](https://github.com/cedws/discord-delete/releases) for macOS (`darwin`)
 - In a terminal, run:
     - `./discord-delete-darwin partial`
 
