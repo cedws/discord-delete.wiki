@@ -1,6 +1,6 @@
 Here's how to run a partial deletion on Linux:
 
-- [Download the latest release](https://github.com/adversarialtools/discord-delete/releases) for Linux
+- [Download the latest release](https://github.com/cedws/discord-delete/releases) for Linux
 - In a terminal, run:
     - `./discord-delete-linux partial`
 
