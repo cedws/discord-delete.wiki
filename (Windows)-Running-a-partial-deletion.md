@@ -1,6 +1,6 @@
 Here's how to run a partial deletion on Windows:
 
-- [Download the latest release](https://github.com/adversarialtools/discord-delete/releases) for Windows
+- [Download the latest release](https://github.com/cedws/discord-delete/releases) for Windows
 - Open a new PowerShell window
 - In PowerShell, run:
     - `./discord-delete-windows.exe partial`
