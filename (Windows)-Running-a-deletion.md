@@ -1,16 +1,16 @@
-Here's how to run a partial deletion on Windows:
+Here's how to run a deletion on Windows:
 
 - [Download the latest release](https://github.com/cedws/discord-delete/releases) for Windows
 - Open a new PowerShell window
 - In PowerShell, run:
-    - `./discord-delete-windows.exe partial`
+    - `./discord-delete-windows.exe`
 
     If that doesn't work, make sure you are signed into the Discord Client. The tool will not be able to automatically fetch your authentication token if you are not signed in.
 
     As a last resort, you may need to instead [[find your authentication token|Finding your authentication token]] and run these commands in PowerShell:
 
     - `$env:DISCORD_TOKEN="[YOUR TOKEN HERE]"`
-    - `./discord-delete-windows.exe partial`
+    - `./discord-delete-windows.exe`
 
 Remember, you can pass `-v` to enable verbose output to get a better idea of what's going on.
 
