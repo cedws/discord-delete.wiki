@@ -5,7 +5,7 @@
 ## Command Usage
 
 Running `discord-delete` without any flags will practically try to delete all messages it can.
-It is highly recommended to run `discord-delete partial --help` for an up-to-date list of possible flags and arguments.
+It is highly recommended to run `discord-delete --help` for an up-to-date list of possible flags and arguments.
 
 At the time of writing the following is the output from said command:
 
