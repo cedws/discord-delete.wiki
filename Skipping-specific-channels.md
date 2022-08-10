@@ -12,7 +12,7 @@ Let's say that the user wants to skip deletion for the following:
 
 The command for skipping these would look something like this:
 
-* `./discord-delete partial -s 777813370090815590 -s 796286628817272843 -s 805364751726280745`
+* `./discord-delete -s 777813370090815590 -s 796286628817272843 -s 805364751726280745`
 
 * If a guild has already been skipped, there is no need to skip individual channels from that guild.
 
