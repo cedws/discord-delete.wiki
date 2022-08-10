@@ -1,17 +1,17 @@
-* [[(Linux) Running a partial deletion|(Linux) Running a partial deletion]]
-* [[(macOS) Running a partial deletion|(macOS) Running a partial deletion]]
-* [[(Windows) Running a partial deletion|(Windows) Running a partial deletion]]
+* [[(Linux) Running a deletion|(Linux) Running a deletion]]
+* [[(macOS) Running a deletion|(macOS) Running a deletion]]
+* [[(Windows) Running a deletion|(Windows) Running a deletion]]
 
 ## Command Usage
 
-Running `discord-delete partial` without any flags will practically try to delete all messages it can.
+Running `discord-delete` without any flags will practically try to delete all messages it can.
 It is highly recommended to run `discord-delete partial --help` for an up-to-date list of possible flags and arguments.
 
 At the time of writing the following is the output from said command:
 
 ```
 Usage:
-  discord-delete partial [flags]
+  discord-delete [flags]
 
 Flags:
   -d, --dry-run             perform dry run without deleting anything
@@ -27,13 +27,13 @@ Global Flags:
 ## Examples
 
 ### Delete all messages more than a week old
-`discord-delete partial --min-age-days 7`
+`discord-delete --min-age-days 7`
 
 ### Delete all messages between a week and two weeks old
-`discord-delete partial --min-age-days 7 --max-age-days 14`
+`discord-delete --min-age-days 7 --max-age-days 14`
 
 ### Delete all message older than a year, but keep one channel's messages
-`discord-delete partial --min-age-days 365 --skip 1122334455`
+`discord-delete --min-age-days 365 --skip 1122334455`
 
 ### Running dry-run mode so no message is deleted
-`discord-delete partial --dry-run --min-age-days 7`
+`discord-delete --dry-run --min-age-days 7`
