@@ -1,14 +1,14 @@
-Here's how to run a partial deletion on Linux:
+Here's how to run a deletion on Linux:
 
 - [Download the latest release](https://github.com/cedws/discord-delete/releases) for Linux
 - In a terminal, run:
-    - `./discord-delete-linux partial`
+    - `./discord-delete-linux`
 
     If that doesn't work, make sure you are signed into the Discord Client. The tool will not be able to automatically fetch your authentication token if you are not signed in.
 
     As a last resort, you may need to instead [[find your authentication token|Finding your authentication token]] and run these commands:
 
-    - `DISCORD_TOKEN=[YOUR TOKEN HERE] ./discord-delete-linux partial`
+    - `DISCORD_TOKEN=[YOUR TOKEN HERE] ./discord-delete-linux`
 
 Remember, you can pass `-v` to enable verbose output to get a better idea of what's going on.
 
