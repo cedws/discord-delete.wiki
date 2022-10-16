@@ -4,9 +4,9 @@ Here's how to run a deletion on Linux:
 - In a terminal, run:
     - `./discord-delete-linux`
 
-    If that doesn't work, make sure you are signed into the Discord Client. The tool will not be able to automatically fetch your authentication token if you are not signed in.
+    If that doesn't work, make sure you are signed into Discord and the client is not running.
 
-    As a last resort, you may need to instead [[find your authentication token|Finding your authentication token]] and run these commands:
+    Otherwise, you may need to instead [find your authentication token](https://github.com/cedws/discord-delete/wiki/Finding-your-authentication-token) and run these commands:
 
     - `DISCORD_TOKEN=[YOUR TOKEN HERE] ./discord-delete-linux`
 
